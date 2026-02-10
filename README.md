@@ -1,6 +1,8 @@
-# API Key Checker
+# New API Checker
 
 A lightweight web tool to check API Key quota and usage for [New API](https://github.com/QuantumNous/new-api) instances. Paste your API key and forward URL to quickly query balance, usage, and model limits.
+
+> **Privacy**: This is a pure frontend project. All API requests are sent directly from your browser to the target New API instance. No data is stored on any server, no backend, no tracking, no analytics. Query history is stored only in your browser's localStorage.
 
 **Demo: [https://apikey.cigo.cc](https://apikey.cigo.cc)**
 
@@ -132,9 +134,11 @@ Features: colored table output, usage percentage, expiration info, model limits,
 
 ---
 
-# API Key Checker (中文)
+# New API Checker (中文)
 
 一个轻量级的 [New API](https://github.com/QuantumNous/new-api) 额度查询工具。粘贴 API Key 和转发地址，快速查询余额、用量和模型限制。
+
+> **隐私安全**：本项目为纯前端应用，不存储任何数据。所有 API 请求由浏览器直接发送到目标 New API 实例，无后端服务、无数据收集、无追踪。查询历史仅保存在浏览器本地 localStorage 中。
 
 **在线演示: [https://apikey.cigo.cc](https://apikey.cigo.cc)**
 

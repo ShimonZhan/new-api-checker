@@ -1,7 +1,20 @@
 {
-  "name": "api-key-checker",
-  "private": true,
-  "version": "0.0.0",
+  "name": "new-api-checker",
+  "version": "1.0.0",
+  "description": "Lightweight API key quota & usage checker for New API instances. Web UI + CLI.",
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shimonzhan/new-api-checker"
+  },
+  "keywords": [
+    "new-api",
+    "api-key",
+    "quota-checker",
+    "usage-checker",
+    "vue3"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",

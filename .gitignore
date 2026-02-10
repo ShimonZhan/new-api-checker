@@ -36,11 +36,13 @@ Thumbs.db
 # Cloudflare
 .wrangler/
 .dev.vars
+wrangler.toml
 
 # Environment & secrets
 .env
 .env.*
 *.pem
+test_token.txt
 
 # OMC state
 .omc/
